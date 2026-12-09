@@ -27,13 +27,11 @@
 
 AVE combines a real non-linear editor with project-aware AI. Search and reason over existing footage, generate new video or images with your own provider accounts, and keep timeline changes visible and editable.
 
-## Latest release — AVE 1.3.8
+## Latest release — AVE 1.4.9
 
-**Your first edit in AVE**
+Long cloud edits can continue after earlier steps are summarized. Create bilingual cuts, follow or cancel a caption translation, and see more of longer clips in the Analysis panel.
 
-Start with your footage or a sample, then follow the editor tips through your first cut. Choose an offline assistant or connect your own AI provider. Open the finished video from its export card in chat.
-
-[Full release notes](https://github.com/lemberalla/ave-releases-v2/releases/tag/v1.3.8)
+[Full release notes](https://github.com/lemberalla/ave-releases-v2/releases/tag/v1.4.9)
 
 ## Built for real editing
 
@@ -69,7 +67,7 @@ External assistants and API providers are optional. If you connect one, AVE send
 2. Open the DMG and drag AVE into Applications.
 3. Launch AVE and create or open a local project.
 
-AVE requires **macOS 14 or later** on an **Apple Silicon Mac, M1 or later**. Screen recording requires **macOS 15 or later**. It is included in the **seven-day Pro trial** and requires **AVE Pro** afterward. Saved recordings remain editable and exportable. The complete download is approximately **1.25 GB** because the Local AI runtime and starter analysis models are included.
+AVE requires **macOS 14 or later** on an **Apple Silicon Mac, M1 or later**. Screen recording requires **macOS 15 or later**. It is included in the **seven-day Pro trial** and requires **AVE Pro** afterward. Saved recordings remain editable and exportable. The complete download is approximately **1.32 GB** because the Local AI runtime and starter analysis models are included.
 
 ## Release files
 

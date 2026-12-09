@@ -27,11 +27,11 @@
 
 AVE combines a real non-linear editor with project-aware AI. Search and reason over existing footage, generate new video or images with your own provider accounts, and keep timeline changes visible and editable.
 
-## Latest release — AVE 1.4.9
+## Latest release — AVE 1.4.10
 
-Long cloud edits can continue after earlier steps are summarized. Create bilingual cuts, follow or cancel a caption translation, and see more of longer clips in the Analysis panel.
+Preview animated bilingual captions on your footage, follow spoken words with highlights and give the translation its own entrance. Footage imported during setup starts analyzing automatically, and editing suggestions follow your interface language.
 
-[Full release notes](https://github.com/lemberalla/ave-releases-v2/releases/tag/v1.4.9)
+[Full release notes](https://github.com/lemberalla/ave-releases-v2/releases/tag/v1.4.10)
 
 ## Built for real editing
 

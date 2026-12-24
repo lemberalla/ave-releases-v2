@@ -86,6 +86,7 @@ One AVE account works in all three. Your plan and AI credits come with you.
 </p>
 
 - Film in the app or pick clips from Photos, then ask for a reel or cut it yourself.
+- Start from one of seven templates, from product launches to year recaps, with your own photos, clips and words. Trying and editing them is free, and exporting needs AVE Pro.
 - Captions are made on your phone, with a second language underneath if you want one.
 - Edit photos and carousels with 23 looks, and make thumbnails from your video.
 - Check how TikTok, Reels and Shorts buttons will cover your video before you post.

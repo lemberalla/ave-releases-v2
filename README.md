@@ -71,7 +71,7 @@ One AVE account works in all three. Your plan and AI credits come with you.
 </p>
 
 - Add your clips, describe the video and pick one of 41 styles, or let AVE choose.
-- Start from one of seven templates and swap in your own photos, clips and words.
+- Start from one of ten templates and swap in your own photos, clips and words.
 - Add captions, cut pauses, edit by transcript or switch between wide and vertical.
 - Edit by hand on a real timeline without an account, and export an MP4 up to 1080p.
 

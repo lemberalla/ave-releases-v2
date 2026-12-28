@@ -42,6 +42,7 @@ One AVE account works in all three. Your plan and AI credits come with you.
 
 - Describe the video you want. AVE finds the best moments, builds the cut and adds captions, titles, color and music.
 - Ask for one change, such as yellow captions or a shorter intro. Every AI step lands on the timeline and can be undone.
+- Ask about chosen clips, a marked part of the timeline or a spot in the picture, and AVE changes only that.
 - Search your footage by what is said or shown, and let AVE pick the best takes from long recordings.
 - Cut by deleting words in the transcript, and remove filler words and long pauses.
 - Turn a wide video vertical while the framing follows the person in your shot.
@@ -52,14 +53,15 @@ One AVE account works in all three. Your plan and AI credits come with you.
 - 23 filters, animated graphics for 11 genres, transitions, stickers and a thumbnail maker.
 - Viral looks that follow the person in your shot, such as big words behind them, and Relight to change the light on them.
 - Original music made on your Mac, up to five minutes long (after a one-time 5.8 GB download), plus a music library and more than 150 sound effects.
-- Seven ready-made templates for launches, recaps, homes, events and reviews.
+- Ten ready-made templates for launches, sales, bookings, recaps, homes, events and reviews, and 51 Styles.
+- Put photos and clips in a card, gold frame, print, phone, laptop or app window.
 
 **Record, finish and share**
 
 - Record your screen with your camera and microphone, then adjust the background, cursor and zooms. Needs macOS 15 or later.
-- Trim, split, ripple, blend, mask and change speed by hand on a multi-track timeline.
+- Trim, split, ripple, blend, mask and change speed by hand on a multi-track timeline, with volume and opacity points right on each clip.
 - Export up to 4K in H.264, H.265 or ProRes, with the right shape for TikTok, Reels, Shorts and YouTube.
-- Continue in Premiere Pro, DaVinci Resolve or Final Cut Pro. Titles and transitions come along to Premiere Pro and DaVinci Resolve, but color changes, moves and resizing don't yet.
+- Continue in Premiere Pro, DaVinci Resolve or Final Cut Pro. Titles, transitions and the position and size of your clips come along to Premiere Pro and DaVinci Resolve, but color changes and animation don't yet.
 - Use AVE's own assistant, a local model, or [connect Claude Code or Codex](https://www.aivideoeditor.app/mcp/).
 
 [See every feature](https://www.aivideoeditor.app/features/) · [Read the guides](https://www.aivideoeditor.app/guides/)
@@ -109,7 +111,7 @@ On Mac and iPhone, your full videos stay on your device. When you ask AVE Cloud 
 
 ## Install AVE for Mac
 
-1. Download AVE from [aivideoeditor.app/download](https://www.aivideoeditor.app/download/). It is about 1.4 GB, because the AI that runs on your Mac is included.
+1. Download AVE from [aivideoeditor.app/download](https://www.aivideoeditor.app/download/). It is about 1.5 GB, because the AI that runs on your Mac is included.
 2. Open the DMG and drag AVE into Applications.
 3. Open AVE, add your clips and say what you want.
 
